@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 86" width="380" height="86" role="img" aria-label="OTÁROLA Soluciones &amp; Servicios TI">
+  <defs>
+    <linearGradient id="shieldGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#133256"/>
+      <stop offset="100%" stop-color="#0B1E36"/>
+    </linearGradient>
+    <linearGradient id="accentGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18B6E8"/>
+      <stop offset="100%" stop-color="#4FD1FA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tech Hexagon / Shield Emblem -->
+  <g transform="translate(6, 5)">
+    <polygon points="38,2 71,21 71,55 38,74 5,55 5,21" fill="url(#shieldGradDark)" stroke="url(#accentGradDark)" stroke-width="3"/>
+    <polygon points="38,9 65,24.5 65,51.5 38,67 11,51.5 11,24.5" fill="none" stroke="#4FD1FA" stroke-width="1" stroke-opacity="0.4"/>
+    <!-- Circuit / Network Nodes -->
+    <line x1="38" y1="15" x2="38" y2="27" stroke="#4FD1FA" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="38" y1="49" x2="38" y2="61" stroke="#4FD1FA" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="18" y1="27" x2="28" y2="33" stroke="#4FD1FA" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="48" y1="43" x2="58" y2="49" stroke="#4FD1FA" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="58" y1="27" x2="48" y2="33" stroke="#18B6E8" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="28" y1="43" x2="18" y2="49" stroke="#18B6E8" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="38" cy="15" r="2.6" fill="#4FD1FA"/>
+    <circle cx="38" cy="61" r="2.6" fill="#4FD1FA"/>
+    <circle cx="18" cy="27" r="2.6" fill="#FFFFFF"/>
+    <circle cx="58" cy="27" r="2.6" fill="#FFFFFF"/>
+    <!-- Central Core Ring -->
+    <circle cx="38" cy="38" r="11" fill="#09182B" stroke="#4FD1FA" stroke-width="3"/>
+    <circle cx="38" cy="38" r="4.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="92" y="42" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="2" fill="#FFFFFF">OTÁROLA</text>
+  
+  <!-- Accent Divider & Subtitle -->
+  <rect x="92" y="50" width="38" height="3.5" rx="1.75" fill="url(#accentGradDark)"/>
+  <text x="137" y="65" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.4" fill="#7DD8F8">Soluciones &amp; Servicios TI</text>
+</svg>

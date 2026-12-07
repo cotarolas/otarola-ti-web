@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 130" width="540" height="130">
+  
+  <path d="M24 22 H112 A8 8 0 0 1 120 30 V42 H109 V33 H27 V85 H109 V76 H120 V88 A8 8 0 0 1 112 96 H24 A8 8 0 0 1 16 88 V30 A8 8 0 0 1 24 22 Z" fill="#FFFFFF" />
+  <path d="M56 96 L50 112 H86 L80 96 Z" fill="#FFFFFF" />
+  <rect x="42" y="110" width="52" height="8" rx="4" fill="#FFFFFF" />
+  
+  <g transform="translate(68, 59)" fill="#96C93D">
+    <circle r="18" />
+    <rect x="-4.5" y="-25" width="9" height="8" rx="2" />
+    <rect x="-4.5" y="17" width="9" height="8" rx="2" />
+    <rect x="-25" y="-4.5" width="8" height="9" rx="2" />
+    <rect x="17" y="-4.5" width="8" height="9" rx="2" />
+    <rect x="-4.5" y="-25" width="9" height="8" rx="2" transform="rotate(45)" />
+    <rect x="-4.5" y="17" width="9" height="8" rx="2" transform="rotate(45)" />
+    <rect x="-25" y="-4.5" width="8" height="9" rx="2" transform="rotate(45)" />
+    <rect x="17" y="-4.5" width="8" height="9" rx="2" transform="rotate(45)" />
+    <circle r="9" fill="#0F172A" />
+  </g>
+  
+  <text x="134" y="86" font-family="Montserrat, &#39;Segoe UI&#39;, Arial, sans-serif" font-weight="700" font-size="68" letter-spacing="1.5" fill="#FFFFFF">TÁROLA</text>
+  
+  <text x="136" y="113" font-family="Inter, &#39;Segoe UI&#39;, Arial, sans-serif" font-weight="500" font-size="18.5" letter-spacing="3.2" fill="#CBD5E1">SOLUCIONES &amp; SERVICIOS TI</text>
+</svg>

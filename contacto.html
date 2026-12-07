@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto y Cotizaciones | OTAROLA TI Costa Rica</title>
+  <meta name="description" content="Solicite una cotización o soporte técnico con OTAROLA TI. Atención por WhatsApp, correo electrónico y formulario de consulta en Puntarenas y Costa Rica.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://otarolati.cr/contacto.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-location-dot"></i> Puntarenas y cobertura en Costa Rica</span>
+        <span><i class="fa-solid fa-shield-halved"></i> Soporte Técnico, Redes y Videovigilancia</span>
+      </div>
+      <div class="topbar-social"><a href="contacto.html"><i class="fa-solid fa-envelope"></i> Contáctenos</a></div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo/logo-otarola-ti.svg" alt="Logotipo OTÁROLA Soluciones &amp; Servicios TI"></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><i class="fa-solid fa-bars"></i></button>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+          <li><a href="productos.html" class="nav-link">Productos</a></li>
+          <li><a href="galeria.html" class="nav-link">Galería</a></li>
+          <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+          <li class="nav-cta"><a href="contacto.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-file-invoice"></i> Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Inicio</a> <span>/</span> <span>Contacto</span></div>
+        <h1>Contáctenos y Solicite su Cotización</h1>
+        <p>Cuéntenos sobre su equipo, red o proyecto de videovigilancia. Le atenderemos con asesoría técnica clara en Puntarenas y Costa Rica.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <h2 style="font-size: 1.65rem; margin-bottom: 0.5rem;">Formulario de Consulta Técnica</h2>
+          <p style="color: var(--color-gray-muted); margin-bottom: 1.25rem;">Complete todos los campos requeridos para estructurar su solicitud.</p>
+          <div class="form-notice">
+            <strong><i class="fa-solid fa-circle-info"></i> ¿Cómo se envía su consulta?</strong><br>
+            Este sitio estático no almacena datos en servidores intermediarios. Al validar el formulario, su solicitud se formateará automáticamente para enviarla de forma real mediante <strong>WhatsApp Oficial</strong> o a través de su <strong>aplicación de correo electrónico</strong>.
+          </div>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nombre">Nombre del cliente o empresa *</label>
+              <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej. Carlos Méndez / Comercial del Pacífico" required>
+              <div class="error-msg" id="errorNombre">Por favor ingrese su nombre (mínimo 3 caracteres).</div>
+            </div>
+            <div class="grid-2" style="gap: 1.25rem; align-items: start;">
+              <div class="form-group">
+                <label for="telefono">Teléfono / WhatsApp *</label>
+                <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="Ej. 8888-8888" required>
+                <div class="error-msg" id="errorTelefono">Ingrese un número de teléfono válido (mínimo 8 dígitos).</div>
+              </div>
+              <div class="form-group">
+                <label for="correo">Correo electrónico *</label>
+                <input type="email" id="correo" name="correo" class="form-control" placeholder="cliente@dominio.com" required>
+                <div class="error-msg" id="errorCorreo">Ingrese una dirección de correo electrónico válida.</div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="servicio">Tipo de servicio o producto solicitado *</label>
+              <select id="servicio" name="servicio" class="form-control" required>
+                <option value="">-- Seleccione una opción --</option>
+                <option value="Reparación de computadoras de escritorio">1. Reparación de computadoras de escritorio</option>
+                <option value="Reparación de laptops">2. Reparación de laptops</option>
+                <option value="Mantenimiento preventivo y correctivo">3. Mantenimiento preventivo y correctivo</option>
+                <option value="Instalación de sistemas operativos y software">4. Instalación de sistemas operativos y software</option>
+                <option value="Recuperación y respaldo de información">5. Recuperación y respaldo de información</option>
+                <option value="Actualización de hardware">6. Actualización de hardware (SSD / RAM)</option>
+                <option value="Configuración de routers">7. Configuración de routers</option>
+                <option value="Instalación y configuración de redes WiFi">8. Instalación y configuración de redes WiFi</option>
+                <option value="Enlaces inalámbricos punto a punto">9. Enlaces inalámbricos punto a punto</option>
+                <option value="Instalación de cámaras CCTV">10. Instalación de cámaras CCTV</option>
+                <option value="Instalación de DVR y NVR">11. Instalación de DVR y NVR</option>
+                <option value="Configuración de acceso remoto">12. Configuración de acceso remoto</option>
+                <option value="Cableado estructurado">13. Cableado estructurado</option>
+                <option value="Instalaciones tecnológicas">14. Instalaciones tecnológicas integrales</option>
+                <option value="Cotización de equipos / catálogo">Cotización de equipos y productos</option>
+              </select>
+              <div class="error-msg" id="errorServicio">Seleccione el tipo de servicio o consulta.</div>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Descripción de la necesidad *</label>
+              <textarea id="mensaje" name="mensaje" rows="5" class="form-control" placeholder="Describa brevemente el problema de su equipo, cantidad de cámaras/puntos de red requeridos o ubicación en Costa Rica..." required></textarea>
+              <div class="error-msg" id="errorMensaje">Por favor detalle su necesidad (mínimo 12 caracteres).</div>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.85rem;">
+              <button type="submit" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Enviar consulta por WhatsApp</button>
+              <button type="button" id="sendEmailBtn" class="btn btn-secondary"><i class="fa-solid fa-envelope"></i> Enviar por Correo Electrónico</button>
+            </div>
+          </form>
+        </div>
+        <div class="reveal">
+          <div class="contact-card">
+            <h3 style="font-size: 1.35rem; margin-bottom: 1rem;">Canales de Atención Directa</h3>
+            <div class="contact-method-item">
+              <i class="fa-brands fa-whatsapp" style="color: var(--color-whatsapp);"></i>
+              <div>
+                <strong>WhatsApp Comercial</strong>
+                <p style="font-size: 0.9rem; color: var(--color-gray-muted); margin-bottom: 0.45rem;">Atención rápida para cotizaciones y coordinación técnica.</p>
+                <a href="#" data-whatsapp-msg="Hola OTAROLA TI, deseo iniciar una consulta comercial." class="btn btn-whatsapp btn-sm">Abrir chat de WhatsApp</a>
+              </div>
+            </div>
+            <div class="contact-method-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Teléfono</strong>
+                <p style="font-size: 0.9rem; color: var(--color-gray-muted);">Configure su línea telefónica en <code>assets/js/main.js</code> (variables <code>whatsappNumero</code> y <code>telefonoVisible</code>).</p>
+              </div>
+            </div>
+            <div class="contact-method-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Correo Comercial</strong>
+                <p style="font-size: 0.9rem; color: var(--color-gray-muted);"><a href="mailto:contacto@otarolati.cr">contacto@otarolati.cr</a> (configurable según su dominio).</p>
+              </div>
+            </div>
+            <div class="contact-method-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Ubicación y Cobertura</strong>
+                <p style="font-size: 0.9rem; color: var(--color-gray-muted);">Base operativa de referencia en <strong>Puntarenas, Costa Rica</strong>, con atención en zonas aledañas y proyectos a nivel nacional.</p>
+              </div>
+            </div>
+            <div class="map-container" aria-label="Mapa de cobertura Puntarenas, Costa Rica">
+              <iframe title="Mapa de referencia Puntarenas, Costa Rica - OTAROLA TI" src="https://www.google.com/maps?q=Puntarenas,+Costa+Rica&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="footer-redes">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="assets/images/logo/logo-otarola-ti-blanco.svg" alt="OTÁROLA Soluciones &amp; Servicios TI" style="height: 48px;"><p><strong>"Soluciones tecnológicas para conectar, proteger y avanzar."</strong></p></div>
+        <div><h4>Navegación</h4><ul class="footer-links"><li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="productos.html">Productos</a></li><li><a href="galeria.html">Galería</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        <div><h4>Soluciones TI</h4><ul class="footer-links"><li><a href="servicios.html#reparacion-pc">Reparación de PC y Laptops</a></li><li><a href="servicios.html#redes-wifi">Redes WiFi y Routers</a></li><li><a href="servicios.html#camaras-cctv">Cámaras CCTV</a></li><li><a href="servicios.html#cableado-estructurado">Cableado Estructurado</a></li></ul></div>
+        <div><h4>Cobertura</h4><ul class="footer-links"><li><a href="contacto.html"><i class="fa-solid fa-location-dot"></i> Puntarenas y Costa Rica</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 OTAROLA TI. Todos los derechos reservados. Costa Rica.</p></div>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="Subir"><i class="fa-solid fa-arrow-up"></i></button>
+  <a href="#" data-whatsapp-msg="Hola OTAROLA TI, me gustaría solicitar una cotización." class="whatsapp-float" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>
